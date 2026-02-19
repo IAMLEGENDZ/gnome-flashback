@@ -1,0 +1,1223 @@
+# Korean translation for gnome-flashback.
+# Copyright (C) 2014 gnome-flashback's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-flashback package.
+#
+#
+# gooroom <gooroom@gooroom.kr>, 2019.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-flashback 3.46\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-flashback/issues\n"
+"POT-Creation-Date: 2026-02-17 21:24+0900\n"
+"PO-Revision-Date: 2026-02-17 21:45+0900\n"
+"Last-Translator: Mohamed Benkouider <newmbk0@gmail.com>\n"
+"Language-Team: Arabic <gnome-ar-list@gnome.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 2.91.7\n"
+
+#: backends/gf-monitor-manager.c:971
+msgid "Built-in display"
+msgstr "الشاشة المدمجة"
+
+#: backends/gf-monitor-manager.c:1002
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:386
+msgid "Unknown"
+msgstr "غير معروف"
+
+#: backends/gf-monitor-manager.c:1004
+msgid "Unknown Display"
+msgstr "شاشة غير معروفة"
+
+#. TRANSLATORS: this is a monitor vendor name, followed by a
+#. * size in inches, like 'Dell 15"'
+#.
+#: backends/gf-monitor-manager.c:1014
+#, c-format
+msgid "%s %s"
+msgstr "%s %s"
+
+#: data/applications/gnome-flashback.desktop.in:4
+msgid "GNOME Flashback"
+msgstr "جنوم فلاش باك"
+
+#: data/applications/gnome-flashback-init.desktop.in:4
+msgid "GNOME Flashback Initialization"
+msgstr "تهيئة جنوم فلاش باك"
+
+#: data/autostart/gnome-flashback-nm-applet.desktop.in:3
+msgid "Network (GNOME Flashback)"
+msgstr "الشبكة (جنوم فلاش باك)"
+
+#: data/autostart/gnome-flashback-nm-applet.desktop.in:4
+msgid "Manage your network connections"
+msgstr "أدِر اتصالاتك الشبكية"
+
+#. TRANSLATORS: Don't translate this text (this is icon name)
+#: data/autostart/gnome-flashback-nm-applet.desktop.in:6
+msgid "nm-device-wireless"
+msgstr "nm-device-wireless"
+
+#: data/autostart/gnome-flashback-screensaver.desktop.in:4
+msgid "Screensaver (GNOME Flashback)"
+msgstr "شاشة التوقف (جنوم فلاش باك)"
+
+#: data/autostart/gnome-flashback-screensaver.desktop.in:5
+msgid "Launch screensaver and locker program"
+msgstr "شغّل تطبيق شاشة التوقف والقفل"
+
+#. TRANSLATORS: Don't translate this text (this is icon name)
+#: data/autostart/gnome-flashback-screensaver.desktop.in:7
+msgid "preferences-desktop-screensaver"
+msgstr "preferences-desktop-screensaver"
+
+#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:4
+msgid "Preferences"
+msgstr "التفضيلات"
+
+#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:5
+msgid "Personal preferences"
+msgstr "التفضيلات الشخصية"
+
+#. TRANSLATORS: Don't translate this text (this is icon name)
+#: data/directories/X-GNOME-Flashback-Settings.directory.desktop.in:7
+msgid "preferences-desktop"
+msgstr "preferences-desktop"
+
+#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:4
+msgid "Administration"
+msgstr "الإدارة"
+
+#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:5
+msgid "Change system-wide settings (affects all users)"
+msgstr "غيّر خصائص النّظام بأكمله (تؤثر على كل المستخدمين)"
+
+#. TRANSLATORS: Don't translate this text (this is icon name)
+#: data/directories/X-GNOME-Flashback-Settings-System.directory.desktop.in:7
+msgid "preferences-system"
+msgstr "preferences-system"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:5
+msgid "a11y-keyboard"
+msgstr "لوحة المفاتيح (تسهيلات)"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:10
+msgid "Audio device selection"
+msgstr "اختيار جهاز الصوت"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:11
+msgid ""
+"If set to true, then GNOME Flashback application will be used to provide the "
+"audio device selection dialog."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لتوفير حوار اختيار جهاز الصوت."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:16
+msgid "Automount manager"
+msgstr "مدير التركيب التلقائي"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:17
+msgid ""
+"If set to true, then GNOME Flashback application will be used to automount "
+"removable media."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لتركيب الوسائط القابلة للإزالة تلقائياً."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:22
+msgid "Bluetooth applet"
+msgstr "ملحق البلوتوث"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:23
+msgid ""
+"If set to true, then GNOME Flashback application will be used to show a "
+"Bluetooth applet."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإظهار ملحق البلوتوث."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:28
+msgid "Desktop background"
+msgstr "خلفية سطح المكتب"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:29
+msgid ""
+"If set to true, then GNOME Flashback application will be used to draw the "
+"desktop background."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لرسم خلفية سطح المكتب."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:34
+msgid "End session dialog"
+msgstr "حوار إنهاء الجلسة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:35
+msgid ""
+"If set to true, then GNOME Flashback application will be used to show the "
+"end session dialog."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإظهار حوار إنهاء الجلسة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:40
+msgid "Idle monitor"
+msgstr "مراقب الخمول"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:41
+msgid ""
+"If set to true, then GNOME Flashback application will be used for user "
+"activity monitoring."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لمراقبة نشاط المستخدم."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:46
+msgid "Input settings"
+msgstr "إعدادات الإدخال"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:51
+msgid "Keyboard layouts and input methods"
+msgstr "تخطيطات لوحة المفاتيح وطرق الإدخال"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:52
+msgid ""
+"If set to true, then GNOME Flashback application will be used to manage "
+"keyboard layouts and input methods."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإدارة تخطيطات لوحة المفاتيح وطرق الإدخال."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:57
+msgid "Notification daemon"
+msgstr "خفي الإشعارات"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:58
+msgid ""
+"If set to true, then GNOME Flashback application will be used to manage "
+"notifications."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإدارة الإشعارات."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:63
+msgid "Authentication agent for polkit"
+msgstr "وكيل المصادقة لـ polkit"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:64
+msgid ""
+"This is the same authentication agent that was provided by PolicyKit-gnome."
+msgstr ""
+"هذا هو نفس وكيل المصادقة الذي كان يوفره PolicyKit-gnome."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:69
+msgid "Power applet"
+msgstr "ملحق الطاقة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:70
+msgid ""
+"If set to true, then GNOME Flashback application will be used to show a "
+"power applet."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإظهار ملحق الطاقة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:75
+msgid "Screencasts"
+msgstr "تسجيلات الشاشة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:76
+msgid ""
+"If set to true, then GNOME Flashback application will be used to record the "
+"screen."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لتسجيل الشاشة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:81
+msgid "Screensaver"
+msgstr "شاشة التوقف"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:82
+msgid ""
+"If set to true, then GNOME Flashback application will be used as a "
+"screensaver."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك كشاشة توقف."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:87
+msgid "Screenshots"
+msgstr "لقطات الشاشة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:88
+msgid ""
+"If set to true, then GNOME Flashback application will be used to take "
+"screenshots."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لأخذ لقطات الشاشة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:93
+msgid "Shell"
+msgstr "الصدفة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:94
+msgid ""
+"If set to true, then GNOME Flashback application will be used as a shell."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك كصدفة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:99
+msgid "Sound applet"
+msgstr "ملحق الصوت"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:100
+msgid ""
+"If set to true, then GNOME Flashback application will be used to show a "
+"sound applet. This is the same sound applet that used to be a part of GNOME "
+"Control Center."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك لإظهار ملحق الصوت. هذا هو نفس ملحق الصوت الذي كان جزءاً من مركز تحكم جنوم."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:105
+msgid "Status Notifier Watcher"
+msgstr "مراقب مُشعِرات الحالة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:106
+msgid ""
+"If set to true, then GNOME Flashback application will be used as Status "
+"Notifier Watcher."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تطبيق جنوم فلاش باك كمراقب مُشعِرات الحالة."
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:111
+msgid "Workarounds"
+msgstr "حلول بديلة"
+
+#: data/schemas/org.gnome.gnome-flashback.gschema.xml:112
+msgid ""
+"If set to true, then GNOME Flashback application will use workarounds to fix "
+"bugs."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيستخدم تطبيق جنوم فلاش باك حلولاً بديلة لإصلاح الأخطاء."
+
+#: data/schemas/org.gnome.gnome-flashback.desktop-background.gschema.xml:5
+msgid "Fade the background on change"
+msgstr "تتلاشى الخلفية عند التغيير"
+
+#: data/schemas/org.gnome.gnome-flashback.desktop-background.gschema.xml:6
+msgid ""
+"If set to true, then fade effect will be used to change the desktop "
+"background."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيُستخدم تأثير التلاشي لتغيير خلفية سطح المكتب."
+
+#: data/schemas/org.gnome.gnome-flashback.input-sources.gschema.xml:8
+msgid "The background color"
+msgstr "لون الخلفية"
+
+#: data/schemas/org.gnome.gnome-flashback.input-sources.gschema.xml:13
+msgid "The foreground color"
+msgstr "لون المقدمة"
+
+#: data/schemas/org.gnome.gnome-flashback.input-sources.gschema.xml:18
+msgid "The font family"
+msgstr "عائلة الخط"
+
+#: data/schemas/org.gnome.gnome-flashback.input-sources.gschema.xml:24
+msgid "The font weight"
+msgstr "وزن الخط"
+
+#: data/schemas/org.gnome.gnome-flashback.input-sources.gschema.xml:29
+msgid "Symbolic"
+msgstr "رمزي"
+
+#: data/schemas/org.gnome.gnome-flashback.workarounds.gschema.xml:5
+msgid "Fix missing app menu button"
+msgstr "إصلاح زر قائمة التطبيق المفقود"
+
+#: data/schemas/org.gnome.gnome-flashback.workarounds.gschema.xml:6
+msgid ""
+"If set to true, then gnome-flashback will force Gtk/ShellShowsAppMenu to "
+"FALSE. Disable if you want to use gnome-settings-daemon overrides in "
+"xsettings plugin for 'Gtk/ShellShowsAppMenu' property."
+msgstr ""
+"إذا ضُبط على \"صحيح\"، فسيجبر جنوم فلاش باك الخاصية Gtk/ShellShowsAppMenu على القيمة FALSE. عطّله إذا أردت استخدام تجاوزات جنوم-الإعدادات-الخفي في ملحق إعدادات X للخاصية 'Gtk/ShellShowsAppMenu'."
+
+#: data/ui/gf-confirm-display-change-dialog.ui:57
+msgid "Do you want to keep these display settings?"
+msgstr "هل ترغب في الاحتفاظ بإعدادات الشاشة هذه؟"
+
+#: data/ui/gf-confirm-display-change-dialog.ui:103
+msgid "_Revert Settings"
+msgstr "اِسترجع الإعدادات"
+
+#: data/ui/gf-confirm-display-change-dialog.ui:118
+msgid "_Keep Changes"
+msgstr "احتفظ بالتغييرات"
+
+#: data/ui/gf-confirm-display-change-dialog.ui:144
+msgid "Confirm Changes"
+msgstr "تأكيد التغييرات"
+
+#: data/xsessions/gnome-flashback-compiz.desktop.in.in:3
+msgid "GNOME Flashback (Compiz)"
+msgstr "جنوم فلاش باك (كومبيز)"
+
+#: data/xsessions/gnome-flashback-compiz.desktop.in.in:4
+msgid "This session logs you into GNOME Flashback with Compiz"
+msgstr "هذه الجلسة تسجّل دخولك إلى جنوم فلاش باك مع كومبيز"
+
+#: data/xsessions/gnome-flashback-metacity.desktop.in.in:3
+msgid "GNOME Flashback (Metacity)"
+msgstr "جنوم فلاش باك (ميتاستي)"
+
+#: data/xsessions/gnome-flashback-metacity.desktop.in.in:4
+msgid "This session logs you into GNOME Flashback with Metacity"
+msgstr "هذه الجلسة تسجّل دخولك إلى جنوم فلاش باك مع ميتاستي"
+
+#: gnome-flashback/gf-confirm-display-change-dialog.c:62
+#, c-format
+msgid "Settings changes will revert in %d second!"
+msgid_plural "Settings changes will revert in %d seconds!"
+msgstr[0] "سيتم التراجع عن تغييرات الإعدادات بعد %d ثانية!"
+msgstr[1] "سيتم التراجع عن تغييرات الإعدادات بعد %d ثانية!"
+
+#: gnome-flashback/gf-main.c:40
+msgid "Enable debugging code"
+msgstr "تفعيل كود التصحيح"
+
+#: gnome-flashback/gf-main.c:46
+msgid "Initialize GNOME Flashback session"
+msgstr "تهيئة جلسة جنوم فلاش باك"
+
+#: gnome-flashback/gf-main.c:52
+msgid "Replace a currently running application"
+msgstr "استبدال تطبيق قيد التشغيل حالياً"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:295
+msgid "Slow Keys Turned On"
+msgstr "تم تفعيل المفاتيح البطيئة"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:296
+msgid "Slow Keys Turned Off"
+msgstr "تم تعطيل المفاتيح البطيئة"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:298
+msgid ""
+"You just held down the Shift key for 8 seconds. This is the shortcut for the "
+"Slow Keys feature, which affects the way your keyboard works."
+msgstr ""
+"لقد ضغطت باستمرار على مفتاح Shift لمدة 8 ثوانٍ. هذا هو الاختصار لميزة المفاتيح البطيئة، والتي تؤثر على طريقة عمل لوحة المفاتيح."
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:303
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:390
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:160
+msgid "Turn Off"
+msgstr "أوقف التشغيل"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:303
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:390
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:170
+msgid "Turn On"
+msgstr "شغّل"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:305
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:392
+msgid "Leave On"
+msgstr "اتركه مفعّلاً"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:305
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:392
+msgid "Leave Off"
+msgstr "اتركه معطّلاً"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:313
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:400
+msgid "Universal Access"
+msgstr "الوصول الشامل"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:379
+msgid "Sticky Keys Turned On"
+msgstr "تم تفعيل المفاتيح اللاصقة"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:380
+msgid "Sticky Keys Turned Off"
+msgstr "تم تعطيل المفاتيح اللاصقة"
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:383
+msgid ""
+"You just pressed the Shift key 5 times in a row.  This is the shortcut for "
+"the Sticky Keys feature, which affects the way your keyboard works."
+msgstr ""
+"لقد ضغطت على مفتاح Shift 5 مرات متتالية. هذا هو الاختصار لميزة المفاتيح اللاصقة، والتي تؤثر على طريقة عمل لوحة المفاتيح."
+
+#: gnome-flashback/liba11y-keyboard/gf-a11y-keyboard.c:385
+msgid ""
+"You just pressed two keys at once, or pressed the Shift key 5 times in a "
+"row. This turns off the Sticky Keys feature, which affects the way your "
+"keyboard works."
+msgstr ""
+"لقد ضغطت على مفتاحين في وقت واحد، أو ضغطت على مفتاح Shift 5 مرات متتالية. هذا يعطل ميزة المفاتيح اللاصقة، والتي تؤثر على طريقة عمل لوحة المفاتيح."
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:109
+msgid "Headphones"
+msgstr "سماعات رأس"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:112
+msgid "Headset"
+msgstr "سماعة رأس مع ميكروفون"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:115
+msgid "Microphone"
+msgstr "ميكروفون"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:178
+#: gnome-flashback/libsound-applet/gvc-stream-status-icon.c:260
+#, c-format
+msgid "Failed to start Sound Preferences: %s"
+msgstr "فشل بدء تفضيلات الصوت: %s"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:248
+msgid "What kind of device did you plug in?"
+msgstr "ما نوع الجهاز الذي وصلته؟"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:262
+msgid "Sound Settings"
+msgstr "إعدادات الصوت"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:269
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:111
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: gnome-flashback/libaudio-device-selection/gf-audio-device-selection-dialog.c:285
+msgid "Unknown Audio Device"
+msgstr "جهاز صوت غير معروف"
+
+#: gnome-flashback/libautomount-manager/gsd-automount-manager.c:175
+#, c-format
+msgid "Unable to mount %s"
+msgstr "تعذّر تركيب %s"
+
+#: gnome-flashback/libautomount-manager/gsd-automount-manager.c:288
+#, c-format
+msgid "Unable to open a folder for %s"
+msgstr "تعذّر فتح مجلد لـ %s"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:339
+msgid "Ask what to do"
+msgstr "اسأل ماذا أفعل"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:345
+msgid "Do Nothing"
+msgstr "لا تفعل شيئاً"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:351
+msgid "Open Folder"
+msgstr "افتح المجلد"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:496
+#, c-format
+msgid "Unable to eject %p"
+msgstr "تعذّر إخراج %p"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:498
+#, c-format
+msgid "Unable to unmount %p"
+msgstr "تعذّر فك تركيب %p"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:707
+msgid "You have just inserted an Audio CD."
+msgstr "لقد أدخلت للتو قرصاً مضغوطاً صوتياً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:709
+msgid "You have just inserted an Audio DVD."
+msgstr "لقد أدخلت للتو قرص DVD صوتي."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:711
+msgid "You have just inserted a Video DVD."
+msgstr "لقد أدخلت للتو قرص DVD فيديو."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:713
+msgid "You have just inserted a Video CD."
+msgstr "لقد أدخلت للتو قرصاً مضغوطاً فيديو."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:715
+msgid "You have just inserted a Super Video CD."
+msgstr "لقد أدخلت للتو قرص فيديو مضغوط فائق."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:717
+msgid "You have just inserted a blank CD."
+msgstr "لقد أدخلت للتو قرصاً مضغوطاً فارغاً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:719
+msgid "You have just inserted a blank DVD."
+msgstr "لقد أدخلت للتو قرص DVD فارغاً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:721
+msgid "You have just inserted a blank Blu-Ray disc."
+msgstr "لقد أدخلت للتو قرص بلو راي فارغاً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:723
+msgid "You have just inserted a blank HD DVD."
+msgstr "لقد أدخلت للتو قرص HD DVD فارغاً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:725
+msgid "You have just inserted a Photo CD."
+msgstr "لقد أدخلت للتو قرصاً مضغوطاً للصور."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:727
+msgid "You have just inserted a Picture CD."
+msgstr "لقد أدخلت للتو قرصاً مضغوطاً للصور."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:729
+msgid "You have just inserted a medium with digital photos."
+msgstr "لقد أدخلت للتو وسيطاً يحوي صوراً رقمية."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:731
+msgid "You have just inserted a digital audio player."
+msgstr "لقد أدخلت للتو مشغل صوت رقمي."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:733
+msgid ""
+"You have just inserted a medium with software intended to be automatically "
+"started."
+msgstr "لقد أدخلت للتو وسيطاً يحوي برمجيات يُقصد تشغيلها تلقائياً."
+
+#. fallback to generic greeting
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:736
+msgid "You have just inserted a medium."
+msgstr "لقد أدخلت للتو وسيطاً."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:738
+msgid "Choose what application to launch."
+msgstr "اختر التطبيق الذي تريد تشغيله."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:747
+#, c-format
+msgid ""
+"Select how to open \"%s\" and whether to perform this action in the future "
+"for other media of type \"%s\"."
+msgstr ""
+"اختر كيف تريد فتح \"%s\" وما إذا كنت تريد تنفيذ هذا الإجراء مستقبلاً لوسائط أخرى من النوع \"%s\"."
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:774
+msgid "_Always perform this action"
+msgstr "نفِّذ هذا الإجراء دائماً"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:783
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:213
+msgid "_Cancel"
+msgstr "ألغِ"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:784
+msgid "_OK"
+msgstr "موافق"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:790
+msgid "_Eject"
+msgstr "أخرِج"
+
+#: gnome-flashback/libautomount-manager/gsd-autorun.c:795
+msgid "_Unmount"
+msgstr "افك التركيب"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:164
+msgid "Send Files"
+msgstr "أرسِل ملفات"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:175
+msgid "Bluetooth Settings"
+msgstr "إعدادات البلوتوث"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:271
+msgid "Bluetooth active"
+msgstr "البلوتوث نشط"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:276
+msgid "Bluetooth disabled"
+msgstr "البلوتوث معطّل"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:282
+#, c-format
+msgid "%d Connected Device"
+msgid_plural "%d Connected Devices"
+msgstr[0] "%d جهاز متصل"
+msgstr[1] "%d أجهزة متصلة"
+
+#: gnome-flashback/libbluetooth-applet/gf-bluetooth-applet.c:288
+msgid "Not Connected"
+msgstr "غير متصل"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:467
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:692
+msgid "Log Out"
+msgstr "تسجيل الخروج"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:470
+msgid "Click Log Out to quit these applications and log out of the system."
+msgstr "انقر \"تسجيل الخروج\" لإغلاق هذه التطبيقات وتسجيل الخروج من النظام."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:472
+#, c-format
+msgid "%s will be logged out automatically in %d second."
+msgid_plural "%s will be logged out automatically in %d seconds."
+msgstr[0] "سيتم تسجيل خروج %s تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم تسجيل خروج %s تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:479
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:696
+msgid "Power Off"
+msgstr "إيقاف التشغيل"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:482
+msgid "Click Power Off to quit these applications and power off the system."
+msgstr "انقر \"إيقاف التشغيل\" لإغلاق هذه التطبيقات وإيقاف تشغيل النظام."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:484
+#, c-format
+msgid "The system will power off automatically in %d second."
+msgid_plural "The system will power off automatically in %d seconds."
+msgstr[0] "سيتم إيقاف تشغيل النظام تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم إيقاف تشغيل النظام تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:491
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:700
+msgid "Restart"
+msgstr "أعد التشغيل"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:494
+msgid "Click Restart to quit these applications and restart the system."
+msgstr "انقر \"أعد التشغيل\" لإغلاق هذه التطبيقات وإعادة تشغيل النظام."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:496
+#, c-format
+msgid "The system will restart automatically in %d second."
+msgid_plural "The system will restart automatically in %d seconds."
+msgstr[0] "سيتم إعادة تشغيل النظام تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم إعادة تشغيل النظام تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:503
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:704
+msgid "Hibernate"
+msgstr "سبات"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:504
+#, c-format
+msgid "The system will hibernate automatically in %d second."
+msgid_plural "The system will hibernate automatically in %d seconds."
+msgstr[0] "سيتم إسبات النظام تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم إسبات النظام تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:511
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:708
+msgid "Suspend"
+msgstr "تعليق"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:512
+#, c-format
+msgid "The system will suspend automatically in %d second."
+msgid_plural "The system will suspend automatically in %d seconds."
+msgstr[0] "سيتم تعليق النظام تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم تعليق النظام تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:519
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:712
+msgid "Hybrid Sleep"
+msgstr "سبات هجين"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.c:520
+#, c-format
+msgid "The system will hybrid sleep automatically in %d second."
+msgid_plural "The system will hybrid sleep automatically in %d seconds."
+msgstr[0] "سيتم إسبات النظام هجيناً تلقائياً بعد %d ثانية."
+msgstr[1] "سيتم إسبات النظام هجيناً تلقائياً بعد %d ثانية."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:29
+msgid "Some programs are still running:"
+msgstr "بعض البرامج لا تزال تعمل:"
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:78
+msgid ""
+"Waiting for these applications to finish. Interrupting them can lead to loss "
+"of data."
+msgstr "بانتظار انتهاء هذه التطبيقات. مقاطعتها قد تؤدي إلى فقدان البيانات."
+
+#: gnome-flashback/libend-session-dialog/gf-inhibit-dialog.ui:125
+msgid "Lock Screen"
+msgstr "اقفل الشاشة"
+
+#: gnome-flashback/libinput-sources/gf-input-sources.c:801
+msgid "Show Keyboard Layout"
+msgstr "أظهر تخطيط لوحة المفاتيح"
+
+#: gnome-flashback/libinput-sources/gf-input-sources.c:867
+msgid "Keyboard"
+msgstr "لوحة المفاتيح"
+
+#: gnome-flashback/libnotifications/gf-bubble.c:619
+#: gnome-flashback/libnotifications/gf-bubble.c:623
+#: gnome-flashback/libnotifications/nd-notification-box.c:321
+#: gnome-flashback/libnotifications/nd-notification-box.c:323
+msgid "Closes the notification."
+msgstr "يغلق الإشعار."
+
+#: gnome-flashback/libnotifications/gf-bubble.c:643
+#: gnome-flashback/libnotifications/gf-bubble.c:674
+#: gnome-flashback/libnotifications/nd-notification-box.c:339
+msgid "Notification summary text."
+msgstr "نص ملخص الإشعار."
+
+#: gnome-flashback/libnotifications/gf-bubble.c:693
+msgid "Notification"
+msgstr "إشعار"
+
+#: gnome-flashback/libnotifications/nd-daemon.c:100
+msgid "Invalid notification identifier"
+msgstr "معرّف إشعار غير صالح"
+
+#: gnome-flashback/libnotifications/nd-daemon.c:181
+msgid "Exceeded maximum number of notifications"
+msgstr "تم تجاوز العدد الأقصى للإشعارات"
+
+#: gnome-flashback/libnotifications/nd-notification-box.c:359
+msgid "Notification body text."
+msgstr "نص متن الإشعار."
+
+#: gnome-flashback/libnotifications/nd-queue.c:445
+msgid "Clear all notifications"
+msgstr "امسح كل الإشعارات"
+
+#: gnome-flashback/libnotifications/nd-queue.c:881
+msgid "Notifications"
+msgstr "الإشعارات"
+
+#: gnome-flashback/libpolkit/flashback-authenticator.c:106
+#, c-format
+msgid "_Password for %s:"
+msgstr "كلمة سر %s:"
+
+#: gnome-flashback/libpolkit/flashback-authenticator.c:110
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:99
+msgid "_Password:"
+msgstr "كلمة السر:"
+
+#: gnome-flashback/libpolkit/flashback-authenticator.c:337
+msgid "Your authentication attempt was unsuccessful. Please try again."
+msgstr "محاولة المصادقة غير ناجحة. حاول مرة أخرى."
+
+#: gnome-flashback/libpolkit/flashback-listener.c:139
+msgid "Authentication dialog was dismissed by the user"
+msgstr "تم إغلاق حوار المصادقة من قبل المستخدم"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:202
+msgid ""
+"An application is attempting to perform an action that requires privileges. "
+"Authentication as one of the users below is required to perform this action."
+msgstr ""
+"يحاول تطبيق القيام بإجراء يتطلب صلاحيات. المصادقة كأحد المستخدمين أدناه مطلوبة لتنفيذ هذا الإجراء."
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:212
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:68
+msgid ""
+"An application is attempting to perform an action that requires privileges. "
+"Authentication is required to perform this action."
+msgstr ""
+"يحاول تطبيق القيام بإجراء يتطلب صلاحيات. المصادقة مطلوبة لتنفيذ هذا الإجراء."
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:217
+msgid ""
+"An application is attempting to perform an action that requires privileges. "
+"Authentication as the super user is required to perform this action."
+msgstr ""
+"يحاول تطبيق القيام بإجراء يتطلب صلاحيات. المصادقة كمستخدم فائق (root) مطلوبة لتنفيذ هذا الإجراء."
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:386
+msgid "Select user..."
+msgstr "اختر مستخدماً..."
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:425
+#, c-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:600
+msgid "Action:"
+msgstr "الإجراء:"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:603
+#, c-format
+msgid "Click to edit %s"
+msgstr "انقر لتحرير %s"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:611
+msgid "Vendor:"
+msgstr "الموزع:"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.c:614
+#, c-format
+msgid "Click to open %s"
+msgstr "انقر لفتح %s"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:8
+#: gnome-flashback/libpolkit/polkit-agent-self-auth-dialog.ui:8
+msgid "Authenticate"
+msgstr "وثِّق"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:53
+msgid "<big><b>Title</b></big>"
+msgstr "<big><b>العنوان</b></big>"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:192
+msgid "<small><b>_Details</b></small>"
+msgstr "<small><b>التفاصيل</b></small>"
+
+#: gnome-flashback/libpolkit/flashback-polkit-dialog.ui:228
+msgid "_Authenticate"
+msgstr "وثِّق"
+
+#: gnome-flashback/libpolkit/polkit-agent-self-auth-dialog.ui:56
+msgid "<big><b>You need permission to perform this action.</b></big>"
+msgstr "<big><b>تحتاج إلى إذن لتنفيذ هذا الإجراء.</b></big>"
+
+#: gnome-flashback/libpolkit/polkit-agent-self-auth-dialog.ui:71
+msgid "Click Continue to get authorization to this action."
+msgstr "انقر \"استمرار\" للحصول على ترخيص لهذا الإجراء."
+
+#: gnome-flashback/libpolkit/polkit-agent-self-auth-dialog.ui:103
+msgid "Continue"
+msgstr "استمرار"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:135
+msgid "Power Settings"
+msgstr "إعدادات الطاقة"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:182
+msgid "Fully Charged"
+msgstr "مشحون بالكامل"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:184
+msgid "Empty"
+msgstr "فارغ"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:190
+#: gnome-flashback/libpower-applet/gf-power-applet.c:195
+msgid "Estimating..."
+msgstr "يجري التقدير..."
+
+#. Translators: this is <hours>:<minutes> Remaining (<percentage>)
+#: gnome-flashback/libpower-applet/gf-power-applet.c:204
+#, c-format
+msgid "%.0f:%02.0f Remaining (%.0f%%)"
+msgstr "المتبقي %.0f:%02.0f (%.0f%%)"
+
+#. Translators: this is <hours>:<minutes> Until Full (<percentage>)
+#: gnome-flashback/libpower-applet/gf-power-applet.c:211
+#, c-format
+msgid "%.0f:%02.0f Until Full (%.0f%%)"
+msgstr "حتى الاكتمال %.0f:%02.0f (%.0f%%)"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:226
+msgid "UPS"
+msgstr "UPS"
+
+#: gnome-flashback/libpower-applet/gf-power-applet.c:228
+msgid "Battery"
+msgstr "بطارية"
+
+#: gnome-flashback/libsound-applet/gf-sound-applet.c:283
+msgid "Output"
+msgstr "خرج"
+
+#: gnome-flashback/libsound-applet/gf-sound-applet.c:286
+msgid "Sound Output Volume"
+msgstr "مستوى صوت الخرج"
+
+#: gnome-flashback/libsound-applet/gf-sound-applet.c:293
+msgid "Input"
+msgstr "دخل"
+
+#: gnome-flashback/libsound-applet/gf-sound-applet.c:296
+msgid "Microphone Volume"
+msgstr "مستوى صوت الميكروفون"
+
+#: gnome-flashback/libsound-applet/gvc-channel-bar.c:535
+#: gnome-flashback/libsound-applet/gvc-channel-bar.c:544
+msgctxt "volume"
+msgid "100%"
+msgstr "١٠٠٪"
+
+#: gnome-flashback/libsound-applet/gvc-channel-bar.c:539
+msgctxt "volume"
+msgid "Unamplified"
+msgstr "غير مضخّم"
+
+#. translators:
+#. * The device has been disabled
+#: gnome-flashback/libsound-applet/gvc/gvc-mixer-control.c:1866
+msgid "Disabled"
+msgstr "معطّل"
+
+#. translators:
+#. * The number of sound outputs on a particular device
+#: gnome-flashback/libsound-applet/gvc/gvc-mixer-control.c:1873
+#, c-format
+msgid "%u Output"
+msgid_plural "%u Outputs"
+msgstr[0] "%u مخرج"
+msgstr[1] "%u مخارج"
+
+#. translators:
+#. * The number of sound inputs on a particular device
+#: gnome-flashback/libsound-applet/gvc/gvc-mixer-control.c:1883
+#, c-format
+msgid "%u Input"
+msgid_plural "%u Inputs"
+msgstr[0] "%u مدخل"
+msgstr[1] "%u مداخل"
+
+#: gnome-flashback/libsound-applet/gvc/gvc-mixer-control.c:2738
+msgid "System Sounds"
+msgstr "أصوات النظام"
+
+#: gnome-flashback/libsound-applet/gvc-stream-status-icon.c:285
+msgid "_Mute"
+msgstr "اكتم"
+
+#: gnome-flashback/libsound-applet/gvc-stream-status-icon.c:294
+msgid "_Sound Preferences"
+msgstr "تفضيلات الصوت"
+
+#: gnome-flashback/libsound-applet/gvc-stream-status-icon.c:424
+msgid "Muted"
+msgstr "مكتوم"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1096
+msgid "Auto arrange icons"
+msgstr "رتب الأيقونات تلقائياً"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1100
+msgid "Align icons to grid"
+msgstr "اصطف الأيقونات على شبكة"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1104
+msgctxt "Free placement of icons"
+msgid "Free"
+msgstr "حر"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1224
+msgid "Name"
+msgstr "الاسم"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1228
+msgid "Date modified"
+msgstr "تاريخ التعديل"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1232
+msgid "Size"
+msgstr "الحجم"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1320
+#: gnome-flashback/libdesktop/gf-create-folder-dialoc.c:102
+msgid "New Folder"
+msgstr "مجلد جديد"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1332
+msgid "Placement"
+msgstr "الموضع"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1338
+msgid "Sort by"
+msgstr "رتب حسب"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1348
+msgid "Change Background"
+msgstr "غيّر الخلفية"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1356
+msgid "Display Settings"
+msgstr "إعدادات العرض"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:1368
+msgid "Open Terminal"
+msgstr "افتح الطرفية"
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3217
+msgid "Folder names cannot contain “/”."
+msgstr "لا يمكن لأسماء المجلدات أن تحتوي على “/”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3219
+msgid "File names cannot contain “/”."
+msgstr "لا يمكن لأسماء الملفات أن تحتوي على “/”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3226
+msgid "A folder cannot be called “.”."
+msgstr "لا يمكن تسمية مجلد “.”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3228
+msgid "A file cannot be called “.”."
+msgstr "لا يمكن تسمية ملف “.”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3235
+msgid "A folder cannot be called “..”."
+msgstr "لا يمكن تسمية مجلد “..”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3237
+msgid "A file cannot be called “..”."
+msgstr "لا يمكن تسمية ملف “..”."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3245
+msgid "A folder name is too long."
+msgstr "اسم المجلد طويل جداً."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3247
+msgid "A file name is too long."
+msgstr "اسم الملف طويل جداً."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3265
+msgid "A folder with that name already exists."
+msgstr "يوجد مجلد بنفس الاسم بالفعل."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3267
+msgid "A file with that name already exists."
+msgstr "يوجد ملف بنفس الاسم بالفعل."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3279
+msgid "Folders with “.” at the beginning of their name are hidden."
+msgstr "المجلدات التي تبدأ أسماؤها بـ “.” تكون مخفية."
+
+#: gnome-flashback/libdesktop/gf-icon-view.c:3281
+msgid "Files with “.” at the beginning of their name are hidden."
+msgstr "الملفات التي تبدأ أسماؤها بـ “.” تكون مخفية."
+
+#: gnome-flashback/libdesktop/gf-icon.c:508
+msgid "Open"
+msgstr "افتح"
+
+#: gnome-flashback/libdesktop/gf-icon.c:544
+msgid "Move to Trash"
+msgstr "انقل إلى سلة المهملات"
+
+#: gnome-flashback/libdesktop/gf-icon.c:564
+msgid "Rename..."
+msgstr "أعد التسمية..."
+
+#: gnome-flashback/libdesktop/gf-icon.c:587
+msgid "Empty Trash"
+msgstr "أفرِغ سلة المهملات"
+
+#: gnome-flashback/libdesktop/gf-icon.c:601
+msgid "Properties"
+msgstr "الخصائص"
+
+#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:112
+msgid "Create"
+msgstr "أنشئ"
+
+#: gnome-flashback/libdesktop/gf-create-folder-dialog.c:140
+#: gnome-flashback/libdesktop/gf-rename-popover.c:117
+msgid "Folder name"
+msgstr "اسم المجلد"
+
+#: gnome-flashback/libdesktop/gf-rename-popover.c:117
+msgid "File name"
+msgstr "اسم الملف"
+
+#: gnome-flashback/libdesktop/gf-rename-popover.c:254
+msgid "Rename"
+msgstr "أعد التسمية"
+
+#: gnome-flashback/libdesktop/gf-home-icon.c:45
+msgid "Home"
+msgstr "المجلد الرئيسي"
+
+#: gnome-flashback/libscreensaver/gf-auth.c:421
+msgid "Your account was given a time limit that has now passed."
+msgstr "تم وضع حد زمني لحسابك وقد انقضى الآن."
+
+#: gnome-flashback/libscreensaver/gf-auth.c:425
+msgid "Sorry, that didn’t work. Please try again."
+msgstr "عذراً، لم ينجح ذلك. حاول مرة أخرى."
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:184
+msgid "Time has expired."
+msgstr "انتهى الوقت."
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:341
+msgid "Checking…"
+msgstr "يجري التحقق…"
+
+#. login: is whacked always translate to Username:
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:372
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:373
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:374
+msgid "Username:"
+msgstr "اسم المستخدم:"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:375
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:376
+msgid "Password:"
+msgstr "كلمة السر:"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:377
+msgid "You are required to change your password immediately (password aged)"
+msgstr "يجب عليك تغيير كلمة السر فوراً (كلمة السر قديمة)"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:378
+msgid "You are required to change your password immediately (root enforced)"
+msgstr "يجب عليك تغيير كلمة السر فوراً (بإجبار من الجذر)"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:379
+msgid "Your account has expired; please contact your system administrator"
+msgstr "انتهت صلاحية حسابك؛ يرجى الاتصال بمسؤول النظام"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:380
+msgid "No password supplied"
+msgstr "لم تُقدم كلمة سر"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:381
+msgid "Password unchanged"
+msgstr "كلمة السر لم تتغير"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:382
+msgid "Cannot get username"
+msgstr "لا يمكن الحصول على اسم المستخدم"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:383
+msgid "Retype new Unix password:"
+msgstr "أعد كتابة كلمة سر يونكس الجديدة:"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:384
+msgid "Enter new Unix password:"
+msgstr "أدخل كلمة سر يونكس الجديدة:"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:385
+msgid "(current) Unix password:"
+msgstr "كلمة سر يونكس (الحالية):"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:386
+msgid "Error while changing NIS password."
+msgstr "خطأ أثناء تغيير كلمة سر NIS."
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:387
+msgid "You must choose a longer password"
+msgstr "يجب اختيار كلمة سر أطول"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:388
+msgid "Password has been already used. Choose another."
+msgstr "كلمة السر مستخدمة بالفعل. اختر أخرى."
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:389
+msgid "You must wait longer to change your password"
+msgstr "يجب الانتظار لفترة أطول لتغيير كلمة السر"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.c:390
+msgid "Sorry, passwords do not match"
+msgstr "عذراً، كلمتا السر غير متطابقتين"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.ui:35
+msgid "Screen Locked"
+msgstr "الشاشة مقفلة"
+
+#: gnome-flashback/libscreensaver/gf-unlock-dialog.ui:108
+msgid "Enter your password"
+msgstr "أدخل كلمة سرك"
+
+#: gnome-flashback/libscreensaver/gf-panel-bottom.c:137
+msgid "logout"
+msgstr "تسجيل الخروج"
